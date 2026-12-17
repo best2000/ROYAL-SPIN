@@ -93,6 +93,8 @@ let coins=Number(localStorage.getItem('royalCoins')) || 1000;
 let played=Number(localStorage.getItem('royalPlayed')) || 0;
 const symbols=['🍒','⭐','💎','7️⃣','🍀'];
 function update(){
+localStorage.setItem('royalCoins',coins);
+localStorage.setItem('royalPlayed',played);
 document.getElementById('coins').textContent=coins;
 document.getElementById('profileCoins').textContent=coins;
 document.getElementById('played').textContent=played;

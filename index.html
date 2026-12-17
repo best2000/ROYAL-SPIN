@@ -1,20 +1,163 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html>
+<html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090a0c"><title>ROYAL SPIN — Free Social Gaming</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROYAL SPIN</title>
 <style>
-:root{--bg:#090a0c;--panel:#151619;--gold:#d8b15d;--gold2:#f4dc9b;--muted:#aaa69b;--line:#4b3b20;--green:#8ad6a6}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#453316 0,#171513 34%,var(--bg) 75%);color:#f7f2e7;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{max-width:760px;margin:auto;padding:16px 15px 40px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:5px 0 15px}.brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:22px}.brand strong{display:block;color:var(--gold2);letter-spacing:2px}.brand small{color:var(--muted);font-size:9px;letter-spacing:2px}.lang,.secondary{background:#1b1a17;color:var(--gold2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-weight:700}.hero{text-align:center;padding:30px 8px 18px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold)}h1{font-size:clamp(34px,9vw,54px);line-height:1.1;letter-spacing:3px;color:var(--gold2);margin:10px 0}.hero p{color:#c6c0b3;max-width:560px;margin:10px auto}.notice{font-size:11px;color:#e8d5a5;border:1px solid #66522b;background:#241d11;border-radius:12px;padding:10px;margin:14px auto;max-width:620px}.balance{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(110deg,#282010,#171719);border:1px solid var(--line);border-radius:15px;padding:13px 15px;margin:12px 0 22px}.balance small{display:block;color:var(--muted);font-size:11px}.points{font-size:23px;font-weight:800;color:var(--gold2)}.tag{border:1px solid var(--line);border-radius:99px;color:var(--gold);padding:5px 10px;font-size:10px}.section{display:flex;justify-content:space-between;align-items:center;margin:22px 0 11px}.section h2{font-size:18px;margin:0}.section span{font-size:10px;color:var(--muted)}.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.game{background:linear-gradient(155deg,#242326,#131416);border:1px solid #453923;border-radius:16px;padding:16px 12px;text-align:center}.emoji{font-size:36px}.game b{display:block;color:var(--gold2);margin:4px 0}.game small{display:block;color:var(--muted);font-size:11px}.play,.spin{background:linear-gradient(100deg,#b88b37,#f2d995);color:#17120a;border:0;border-radius:10px;padding:12px 14px;font-weight:900;width:100%;margin-top:12px}.play:disabled,.spin:disabled{opacity:.55}.game-panel{display:none;margin-top:18px;padding:17px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#201b12,#121316);text-align:center}.game-panel.open{display:block}.game-panel h3{margin:0;color:var(--gold2);font-size:20px}.reels{display:flex;justify-content:center;gap:9px;margin:18px auto}.reel{width:clamp(75px,23vw,110px);height:88px;display:grid;place-items:center;background:linear-gradient(#fff4d2,#d9bd7a);border:4px solid #a77c2c;border-radius:13px;color:#20170a;font-size:42px;box-shadow:inset 0 0 0 2px #fff8df}.spin-note{color:var(--muted);font-size:11px}.result{min-height:27px;color:var(--green);font-weight:700;margin:12px 0 0}.secondary{margin-top:10px;width:100%}.feature{display:grid;grid-template-columns:1fr 1fr;gap:10px}.feature article{background:var(--panel);border:1px solid #393127;border-radius:13px;padding:13px}.feature h3{font-size:13px;color:var(--gold2);margin:0 0 4px}.feature p{font-size:11px;color:var(--muted);margin:0}.footer{text-align:center;color:#8f8b82;font-size:10px;border-top:1px solid var(--line);margin-top:27px;padding-top:15px}.footer strong{color:var(--gold)}@media(max-width:420px){.feature{grid-template-columns:1fr}}
-</style></head>
-<body><main class="wrap">
-<header class="top"><div class="brand"><div class="mark">♛</div><div><strong>ROYAL SPIN</strong><small>FREE SOCIAL GAMING</small></div></div><button class="lang" id="langBtn">RU / EN</button></header>
-<section class="hero"><div class="eyebrow" data-k="eyebrow">THE ROYAL GAME ROOM</div><h1>ROYAL SPIN</h1><p data-k="intro">A premium social gaming lounge. Play for fun with virtual points — no deposits or cash prizes.</p><div class="notice" data-k="notice">DEMO ONLY · Virtual points have no cash value. No purchases, transfers, redemptions or prizes.</div></section>
-<section class="balance"><div><small data-k="balance">YOUR DEMO SCORE</small><div class="points"><span id="points">1000</span> <span data-k="pts">PTS</span></div></div><span class="tag" data-k="free">FREE PLAY</span></section>
-<div class="section"><h2 data-k="choose">Choose your game</h2><span>DEMO MODE</span></div>
-<section class="games"><article class="game"><div class="emoji">🎰</div><b data-k="slots">Lucky Slots</b><small data-k="slotsDesc">Three-reel demo game</small><button class="play" id="openSlots" data-k="play">PLAY</button></article><article class="game"><div class="emoji">🎡</div><b data-k="roulette">Royal Roulette</b><small data-k="soonDesc">Coming in a future update</small><button class="play" disabled data-k="soon">SOON</button></article></section>
-<section class="game-panel" id="slotPanel"><h3 data-k="slotTitle">ROYAL SLOTS</h3><div class="spin-note" data-k="spinHint">Press spin for a free demo round. No points are spent.</div><div class="reels" aria-label="Slot reels"><div class="reel" id="r1">👑</div><div class="reel" id="r2">💎</div><div class="reel" id="r3">🍒</div></div><button class="spin" id="spinBtn" data-k="spin">SPIN FREE</button><div class="result" id="result" aria-live="polite"></div><button class="secondary" id="closeSlots" data-k="close">CLOSE GAME</button></section>
-<div class="section"><h2 data-k="lounge">Your royal lounge</h2><span>ROYAL SPIN</span></div><section class="feature"><article><h3 data-k="profile">Demo profile</h3><p data-k="profileDesc">Guest player. This prototype does not collect personal data.</p></article><article><h3 data-k="scores">Friendly scores</h3><p data-k="scoresDesc">Your score stays in this browser session only.</p></article></section>
-<footer class="footer"><strong>ROYAL SPIN</strong><p data-k="footer">Entertainment prototype only. No real-money gambling, payments, prizes or cash-outs.</p></footer></main>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#f5d477;font-family:Arial,sans-serif;text-align:center}
+header{padding:28px 12px;border-bottom:1px solid #9b7628}
+h1{font-size:34px;letter-spacing:5px;margin:0;color:#eac45c}
+.sub{color:#aaa;margin-top:8px}
+.balance{margin:20px auto;padding:13px;border:1px solid #b18a35;border-radius:12px;width:85%;max-width:320px}
+#coins{font-size:24px;color:#ffe08a}
+main{max-width:650px;margin:auto;padding:18px}
+button{background:linear-gradient(135deg,#f6d77c,#a87920);border:0;border-radius:10px;padding:13px 20px;font-weight:bold;color:#17100a;font-size:16px;cursor:pointer;margin:6px}
+button:active{transform:scale(.97)}
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}
+.game{background:#171717;border:1px solid #75571e;border-radius:14px;padding:20px 8px;cursor:pointer}
+.game b{display:block;font-size:19px;margin-top:9px}
+.panel{display:none;background:#151515;border:1px solid #8e6a25;border-radius:15px;padding:20px;margin-top:20px}
+.panel.active{display:block}
+.machine{font-size:48px;letter-spacing:5px;margin:25px 0}
+.result{min-height:28px;color:#ffe49b}
+input{width:90px;padding:10px;background:#222;color:white;border:1px solid #a78336;border-radius:8px}
+footer{padding:30px;color:#777;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>ROYAL SPIN</h1>
+<div class="sub">THE ROYAL GAME LOUNGE</div>
+</header>
+
+<div class="balance">ВАШ БАЛАНС<br><strong id="coins">1000</strong> 🪙</div>
+
+<main>
+<h2>ИГРОВОЕ ЛОББИ</h2>
+<p>Выбери свою игру</p>
+
+<div class="games">
+<div class="game" onclick="openGame('slots')">🎰<b>Lucky Slots</b></div>
+<div class="game" onclick="openGame('roulette')">🎡<b>Roulette</b></div>
+<div class="game" onclick="openGame('blackjack')">🃏<b>Blackjack</b></div>
+<div class="game" onclick="openGame('profile')">👤<b>Profile</b></div>
+</div>
+
+<section id="slots" class="panel">
+<h2>🎰 LUCKY SLOTS</h2>
+<div class="machine" id="reels">🍒 ⭐ 💎</div>
+<p>Стоимость игры: 10 очков</p>
+<button onclick="spin()">SPIN</button>
+<div class="result" id="slotResult"></div>
+</section>
+
+<section id="roulette" class="panel">
+<h2>🎡 ROULETTE</h2>
+<p>Выбери цвет</p>
+<button onclick="playRoulette('red')">🔴 Красное</button>
+<button onclick="playRoulette('black')">⚫ Чёрное</button>
+<button onclick="playRoulette('green')">🟢 Зелёное</button>
+<div class="machine" id="wheel">🎡</div>
+<div class="result" id="rouletteResult"></div>
+</section>
+
+<section id="blackjack" class="panel">
+<h2>🃏 BLACKJACK</h2>
+<p>Набери 21 очко или приблизься к нему.</p>
+<div id="cards">Нажми «Новая игра»</div>
+<button onclick="newBlackjack()">Новая игра</button>
+<button onclick="hit()">Ещё карту</button>
+<button onclick="stand()">Остановиться</button>
+<div class="result" id="bjResult"></div>
+</section>
+
+<section id="profile" class="panel">
+<h2>👤 PROFILE</h2>
+<p>ROYAL SPIN PLAYER</p>
+<p>Баланс: <span id="profileCoins">1000</span> 🪙</p>
+<p>Сыграно игр: <span id="played">0</span></p>
+<button onclick="showLobby()">В лобби</button>
+</section>
+
+</main>
+<footer>
+ROYAL SPIN · DEMO VERSION<br>
+Только виртуальные очки. Без денежных ставок и выплат.
+</footer>
+
 <script>
-const words={en:{eyebrow:'THE ROYAL GAME ROOM',intro:'A premium social gaming lounge. Play for fun with virtual points — no deposits or cash prizes.',notice:'DEMO ONLY · Virtual points have no cash value. No purchases, transfers, redemptions or prizes.',balance:'YOUR DEMO SCORE',pts:'PTS',free:'FREE PLAY',choose:'Choose your game',slots:'Lucky Slots',slotsDesc:'Three-reel demo game',play:'PLAY',roulette:'Royal Roulette',soonDesc:'Coming in a future update',soon:'SOON',slotTitle:'ROYAL SLOTS',spinHint:'Press spin for a free demo round. No points are spent.',spin:'SPIN FREE',close:'CLOSE GAME',lounge:'Your royal lounge',profile:'Demo profile',profileDesc:'Guest player. This prototype does not collect personal data.',scores:'Friendly scores',scoresDesc:'Your score stays in this browser session only.',footer:'Entertainment prototype only. No real-money gambling, payments, prizes or cash-outs.',win:'Royal match! +50 demo points added to your score.',near:'Two symbols matched! +10 demo points.',miss:'Nice spin! Try another free round.',spinning:'Spinning…'},ru:{eyebrow:'КОРОЛЕВСКАЯ ИГРОВАЯ КОМНАТА',intro:'Премиальная игровая зона. Играйте ради развлечения с виртуальными очками — без депозитов и денежных призов.',notice:'ТОЛЬКО ДЕМО · Виртуальные очки не имеют денежной ценности. Покупки, переводы, обмен и призы отсутствуют.',balance:'ВАШ ДЕМО-СЧЁТ',pts:'ОЧКОВ',free:'БЕСПЛАТНАЯ ИГРА',choose:'Выберите игру',slots:'Счастливые слоты',slotsDesc:'Демо-игра с тремя барабанами',play:'ИГРАТЬ',roulette:'Королевская рулетка',soonDesc:'Появится в будущем обновлении',soon:'СКОРО',slotTitle:'КОРОЛЕВСКИЕ СЛОТЫ',spinHint:'Нажмите, чтобы бесплатно запустить демо-раунд. Очки не списываются.',spin:'КРУТИТЬ БЕСПЛАТНО',close:'ЗАКРЫТЬ ИГРУ',lounge:'Ваша королевская гостиная',profile:'Демо-профиль',profileDesc:'Гостевой режим. Прототип не собирает персональные данные.',scores:'Дружеский счёт',scoresDesc:'Счёт хранится только в текущем сеансе браузера.',footer:'Только развлекательный прототип. Нет азартных игр на деньги, платежей, призов или вывода средств.',win:'Королевское совпадение! К счёту добавлено 50 демо-очков.',near:'Совпали два символа! +10 демо-очков.',miss:'Отличное вращение! Попробуйте ещё раз бесплатно.',spinning:'Барабаны вращаются…'}};
-let lang='en',score=1000,busy=false;const symbols=['👑','💎','🍒','⭐','🔔','🍀'];const el=id=>document.getElementById(id);function msg(k){el('result').textContent=words[lang][k]}function setLang(){document.documentElement.lang=lang;document.querySelectorAll('[data-k]').forEach(x=>x.textContent=words[lang][x.dataset.k]);el('langBtn').textContent=lang==='en'?'RU / EN':'EN / RU';el('result').textContent=''}el('langBtn').onclick=()=>{lang=lang==='en'?'ru':'en';setLang()};el('openSlots').onclick=()=>{el('slotPanel').classList.add('open');el('slotPanel').scrollIntoView({behavior:'smooth',block:'center'})};el('closeSlots').onclick=()=>el('slotPanel').classList.remove('open');el('spinBtn').onclick=()=>{if(busy)return;busy=true;el('spinBtn').disabled=true;msg('spinning');let ticks=0;const timer=setInterval(()=>{['r1','r2','r3'].forEach(id=>el(id).textContent=symbols[Math.floor(Math.random()*symbols.length)]);ticks++;if(ticks>=10){clearInterval(timer);const result=[symbols[Math.floor(Math.random()*symbols.length)],symbols[Math.floor(Math.random()*symbols.length)],symbols[Math.floor(Math.random()*symbols.length)]];['r1','r2','r3'].forEach((id,i)=>el(id).textContent=result[i]);const matches=result[0]===result[1]&&result[1]===result[2];const pair=result[0]===result[1]||result[0]===result[2]||result[1]===result[2];if(matches){score+=50;msg('win')}else if(pair){score+=10;msg('near')}else msg('miss');el('points').textContent=score;busy=false;el('spinBtn').disabled=false}},110)};
-</script></body></html>
+let coins=1000,played=0;
+const symbols=['🍒','⭐','💎','7️⃣','🍀'];
+function update(){
+document.getElementById('coins').textContent=coins;
+document.getElementById('profileCoins').textContent=coins;
+document.getElementById('played').textContent=played;
+}
+function openGame(id){
+document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+function showLobby(){
+document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+}
+function spin(){
+if(coins<10){document.getElementById('slotResult').textContent='Недостаточно очков';return}
+coins-=10;played++;
+let a=symbols[Math.floor(Math.random()*5)];
+let b=symbols[Math.floor(Math.random()*5)];
+let c=symbols[Math.floor(Math.random()*5)];
+document.getElementById('reels').textContent=a+' '+b+' '+c;
+let win=0;
+if(a===b&&b===c)win=100;
+else if(a===b||b===c||a===c)win=25;
+coins+=win;
+document.getElementById('slotResult').textContent=win?'Победа! +'+win+' очков':'Попробуй ещё раз!';
+update();
+}
+function playRoulette(color){
+if(coins<10){document.getElementById('rouletteResult').textContent='Недостаточно очков';return}
+coins-=10;played++;
+let n=Math.floor(Math.random()*37);
+let result=n===0?'green':n%2?'red':'black';
+document.getElementById('wheel').textContent=n+' '+(result==='red'?'🔴':result==='black'?'⚫':'🟢');
+let win=result===color?(color==='green'?360:20):0;
+coins+=win;
+document.getElementById('rouletteResult').textContent=win?'Победа! +'+win+' очков':'Не угадал. Выпало '+n;
+update();
+}
+let player=[],dealer=[],finished=true;
+function card(){return Math.floor(Math.random()*10)+1}
+function total(hand){return hand.reduce((a,b)=>a+b,0)}
+function newBlackjack(){
+if(coins<10){document.getElementById('bjResult').textContent='Недостаточно очков';return}
+coins-=10;played++;player=[card(),card()];dealer=[card(),card()];finished=false;renderBJ();update();
+}
+function renderBJ(){
+document.getElementById('cards').innerHTML='Твои карты: '+player.join(' + ')+' = '+total(player)+'<br>Карты дилера: '+dealer[0]+' + '+(finished?dealer[1]:'❔')+(finished?' = '+total(dealer):'');
+}
+function hit(){
+if(finished||!player.length)return;
+player.push(card());renderBJ();
+if(total(player)>=21)stand();
+}
+function stand(){
+if(finished||!player.length)return;
+while(total(dealer)<17)dealer.push(card());
+finished=true;
+let p=total(player),d=total(dealer),msg='';
+if(p>21)msg='Перебор!';
+else if(d>21||p>d){coins+=20;msg='Победа! +20 очков';}
+else if(p===d){coins+=10;msg='Ничья. Возврат 10 очков';}
+else msg='Дилер выиграл';
+renderBJ();
+document.getElementById('bjResult').textContent=msg;
+update();
+}
+update();
+</script>
+</body>
+</html>
+

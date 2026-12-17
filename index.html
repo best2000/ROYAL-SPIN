@@ -89,7 +89,8 @@ ROYAL SPIN · DEMO VERSION<br>
 </footer>
 
 <script>
-let coins=1000,played=0;
+let coins=Number(localStorage.getItem('royalCoins')) || 1000;
+let played=Number(localStorage.getItem('royalPlayed')) || 0;
 const symbols=['🍒','⭐','💎','7️⃣','🍀'];
 function update(){
 document.getElementById('coins').textContent=coins;
